@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#c5a0fa" stroke="#111" stroke-width="4"/>
+  <text x="8" y="43" fill="#111" font-family="Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-3">JA</text>
+  <circle cx="51" cy="43" r="4" fill="#e4f47b" stroke="#111" stroke-width="2"/>
+</svg>
